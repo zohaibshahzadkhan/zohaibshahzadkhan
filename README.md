@@ -1,80 +1,68 @@
-# 👋 Zohaib Shahzad
+<img src="./banner.png" alt="Zohaib Shahzad, Frontend / Full-Stack Engineer, Berlin. Career timeline: TerraLoupe 2018, Edge Case Research 2020, full-stack diploma 2024, Thea Care 2025, open to new roles." width="100%">
 
-Welcome to my GitHub profile! Here you'll find a collection of projects, contributions, and insights into my journey as a **Frontend Software Engineer**. Feel free to explore and connect!
+**Frontend / Full-Stack Engineer with 5+ years in product teams, now building docmind, an AI assistant for German letters.**
 
+Berlin, Germany · Open to Senior Frontend / Full-Stack roles · [Portfolio](https://my-portfolio-iota-ten-10.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/zohaibshahzad00/) · [Email](mailto:zohaibshahzad16@gmail.com)
 
-## 🏆 About Me
+## Now building: docmind
 
-- **Name:** Zohaib Shahzad  
-- **Location:** Berlin, Germany 🇩🇪  
-- **Experience:** 5+ years in Software Engineering
-- **Languages:** English (Professional), German (A2 - Learning)  
+An AI assistant that helps internationals in Germany understand and answer official letters and contracts. In development.
 
+## Stack
 
-##  Work Experience
+ React · Next.js · Vue.js · JavaScript · Python. REST APIs · AWS (fundamentals)
 
-### Founding Full Stack Engineer​ – TheaCare
-  **Sep 2025 – Present** | Hybrid – Berlin, Germany
+## Experience
 
-- Founding engineer working closely with the CEO and CTO to shape the product.
-- Built and maintained the core Next.js frontend and Python backend, ensuring.
-- Integrated PostHog for analytics, improving error tracking and data-driven insights.
-- Enhanced infrastructure and deployment using AWS CDK and Amplify.
-- Improved UX and product usability, driving better customer engagement
-- Defined architecture and technical roadmap, balancing speed and maintainability.
-- Established coding standards, testing practices, and deployment workflows.
-  
-### Frontend Software Engineer II – Edge Case Research
-  **June 2020 – Jan 2024** | Remote – Munich, Germany
+### Career break · Family emergency, then professional development
+**Dec 2025 – Present** · Berlin, Germany
 
-- Developed responsive web applications using **Vue.js** and **React**, improving user satisfaction.
-- Optimized frontend performance, reducing load times and improving efficiency.
-- Migrated legacy codebases to modern frameworks, enhancing maintainability and reducing technical debt.
-- Conducted knowledge-sharing sessions on frontend development best practices.
+- Supported my family through an emergency; now resolved and fully available
+- Building docmind and working with a spec-driven Claude Code workflow
 
-### Frontend Software Engineer – TerraLoupe
-   **Sept 2018 – June 2020** | Remote – Munich, Germany
+### Founding Full Stack Engineer · Thea Care
+**Sep 2025 – Nov 2025** · Berlin, Germany (hybrid)
 
-- Led frontend development for the **TerraLabel** project using **React**.
-- Designed and proposed UI/UX improvements, increasing user engagement.
-- Established and enforced testing standards, creating unit tests with **Jest** and **React Testing Library**.
+- Founding engineer on a Next.js skincare product, working directly with the CEO and CTO on product priorities
+- Stabilised the existing Next.js frontend, fixing bugs and broken flows that blocked users
+- Introduced structured state management with Zustand, replacing prop drilling and scattered local state
+- Configured PostHog product analytics and error tracking, giving the founders their first data on user behaviour
+- Role ended when the company's funding application covering the position was not approved
 
+### Career development and full-stack upskilling
+**Jan 2024 – Aug 2025** · Berlin, Germany
 
-##  Technical Skills
+- Completed the Full Stack Software Development Diploma (Code Institute): Python, Django, Django REST Framework, PostgreSQL, React
+- Built [SocialVibe](https://github.com/zohaibshahzadkhan/socialvibe), a social app with a React frontend and [Django REST API](https://github.com/zohaibshahzadkhan/socialvibe-api)
+- Completed a 47-hour AWS Bootcamp (The Cloud Bootcamp) with [guided labs](https://github.com/zohaibshahzadkhan/aws-projects)
 
-###  Programming Languages
-- **HTML, CSS, JavaScript, TypeScript, Python**
+### Frontend Software Engineer · Edge Case Research
+**Jun 2020 – Jan 2024** · Munich, Germany (remote)
 
-###  Frameworks & Libraries
-- **React, Next.js, Vue.js, Django, Bootstrap, Tailwind CSS**
-- **Testing:** Jest, Vitest
+- Built and maintained the frontend of nLoop, a safety-case management platform used by autonomous-driving and EV teams
+- Integrated RESTful APIs with backend teams for reliable data flow
+- Improved frontend performance and accessibility across the application
 
-### Cloud & DevOps
-- **AWS, Docker, Kubernetes, CI/CD Pipelines**
+### Frontend Software Engineer · TerraLoupe
+**Sep 2018 – Jun 2020** · Munich, Germany (remote)
 
-### Tools & Platforms
-- **Git, GitHub, Jira, Heroku**
+- Led frontend development of TerraLabel in React, delivering reusable, high-quality UI components
+- Introduced unit testing with Jest and kept code quality consistent
 
+### Lab Engineer · Bahria University
+**Aug 2016 – Aug 2018** · Pakistan
+
+- Lab instructor in the Department of Software Engineering
 
 ## Education
 
-- 🎓 **Diploma in Cloud Technologies** – The Cloud Bootcamp *(Ongoing, Dec 2024 – Present)*
-- 🎓 **Diploma in Full Stack Software Development** – Code Institute *(Jan 2024 – July 2024)*
-- 🎓 **Master’s in Software Engineering** – Bahria University *(2017 – 2019)*
-- 🎓 **Bachelor’s in Software Engineering** – Bahria University *(2012 – 2016)*
+- **Master's in Software Engineering**, Bahria University · 2017 – 2019
+- **Bachelor's in Software Engineering**, Bahria University · 2012 – 2016
 
+## Contact
 
-## Interests & Learning
-
-- Passionate about **Cloud Computing & DevOps**, currently exploring **multi-cloud** strategies.
-- Enthusiastic about **frontend performance optimization** and **user-centric design**.
-- Continuously learning **German 🇩🇪** .
-
-
-## 🔗 Connect with Me
-
-- **LinkedIn:** [Zohaib Shahzad](https://www.linkedin.com/in/zohaibshahzad00/)
-- **Medium:** [Zohaib Shahzad](https://medium.com/@zohaibshahzad16)
-
-*Thanks for visiting my profile! Let’s connect and build something amazing together.*
-
+- **Email:** [zohaibshahzad16@gmail.com](mailto:zohaibshahzad16@gmail.com)
+- **LinkedIn:** [linkedin.com/in/zohaibshahzad00](https://www.linkedin.com/in/zohaibshahzad00/)
+- **Portfolio:** [my-portfolio-iota-ten-10.vercel.app](https://my-portfolio-iota-ten-10.vercel.app/)
+- **Languages:** English (fluent), German (A2, learning)
+- **Work authorisation:** German residence permit, no sponsorship required
